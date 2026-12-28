@@ -1,17 +1,24 @@
-# Remotion 自编排示例 / remotion-composition-experiments
+# Remotion · 三条口播时间轴
 
-简体中文 · [English](README.en.md)
+**简体中文** · [English](README.en.md)
 
-**用 Remotion 实验自动编排和渲染的组合方式。**
+把三组字幕时间点与画面组件组合成独立构图，检查字幕、图形和讲述节奏是否同步。
 
-Remotion composition experiments.
+## 快速开始
 
-可用本地素材对照组合配置和渲染结果。
+安装 Node.js 依赖后，在 Remotion Studio 中查看构图。完整预览需要另配原片和音效。
 
-## 项目入口
+```sh
+npm install
+npm run studio
+```
 
-[package.json](package.json)
+打开 first 构图。对照 `public/data/first.cues.json` 和 `src/scenes/sceneData.ts`，检查一条字幕的时间与图形出现的时刻。
 
-## 当前范围
+## 使用说明
 
-Remotion 组合实验。
+用自己的素材替换 mediaFile 所指路径，并检查 `public/sfx/` 中的音效文件。缺少媒体时播放器可能报错。
+
+## 相关文件
+
+[src/Root.tsx](src/Root.tsx) · [src/EditorialVideo.tsx](src/EditorialVideo.tsx) · [src/scenes/sceneData.ts](src/scenes/sceneData.ts) · [public/data/first.cues.json](public/data/first.cues.json)

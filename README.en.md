@@ -1,15 +1,24 @@
-# remotion-composition-experiments
+# Remotion Editorial Compositions
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Remotion composition experiments.**
+Combine three sets of timed captions with reusable graphics. Inspect how overlays and captions align with speech in each composition.
 
-Open the composition project and test the Remotion setup with an approved media sample.
+## Quick start
 
-## Getting started
+Install the Node.js dependencies and open Remotion Studio. Full playback requires your own source clips and effects.
 
-Use package.json to check dependencies and available preview or render commands.
+```sh
+npm install
+npm run studio
+```
 
-## Project entry point
+Open the first composition. Compare `public/data/first.cues.json` with `src/scenes/sceneData.ts` to check when a graphic enters relative to its caption.
 
-[package.json](package.json)
+## Usage notes
+
+Supply footage at the mediaFile paths and check effects under `public/sfx/`. Missing files may cause playback errors.
+
+## Files and resources
+
+[src/Root.tsx](src/Root.tsx) · [src/EditorialVideo.tsx](src/EditorialVideo.tsx) · [src/scenes/sceneData.ts](src/scenes/sceneData.ts) · [public/data/first.cues.json](public/data/first.cues.json)
