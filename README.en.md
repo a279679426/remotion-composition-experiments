@@ -19,6 +19,8 @@ Open the first composition. Compare `public/data/first.cues.json` with `src/scen
 
 ## Usage notes
 
+Bundled src/index.ts and its local imports with esbuild. Third-party packages were external. Media loading and full rendering remain untested.
+
 Supply footage at the mediaFile paths and check effects under `public/sfx/`. Missing files may cause playback errors.
 
 ## Files and resources

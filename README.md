@@ -19,6 +19,8 @@ npm run studio
 
 ## 使用说明
 
+用 esbuild 打包了 src/index.ts 与本地模块。第三方依赖单独处理，未验证媒体加载与整片导出。
+
 用自己的素材替换 mediaFile 所指路径，并检查 `public/sfx/` 中的音效文件。缺少媒体时播放器可能报错。
 
 ## 相关文件
