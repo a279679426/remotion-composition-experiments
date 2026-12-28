@@ -1,6 +1,8 @@
 # Remotion Editorial Compositions
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/remotion-composition-experiments.html)
+
+## How do I synchronize captions and motion graphics in Remotion?
 
 Combine three sets of timed captions with reusable graphics. Inspect how overlays and captions align with speech in each composition.
 

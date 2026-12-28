@@ -1,6 +1,8 @@
 # Remotion · 三条口播时间轴
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/remotion-composition-experiments.html)
+
+## 怎么在 Remotion 里对齐字幕时间点和图形动效？
 
 把三组字幕时间点与画面组件组合成独立构图，检查字幕、图形和讲述节奏是否同步。
 
